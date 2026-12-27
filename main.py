@@ -1,8 +1,9 @@
 import os
 
 NOTE = (
-    "Blame Felix: Sunday 9:15 he filled my tank with sparkling water, "
-    "so Monday my steam wand is dripping burps of foam onto his clean work shirt."
+    "Blame Theo: Sunday 10:05 he rinsed paintbrushes in my tank, "
+    "so Monday Marta's espresso drips out tie-dye while Felix films "
+    "her white blouse turning rainbow."
 )
 
 
