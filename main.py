@@ -1,9 +1,9 @@
 import os
 
 NOTE = (
-    "Blame Theo: Sunday 10:05 he rinsed paintbrushes in my tank, "
-    "so Monday Marta's espresso drips out tie-dye while Felix films "
-    "her white blouse turning rainbow."
+    "Blame Felix: Sunday 21:40 he developed film in my tank, "
+    "so Monday Marta's espresso drips out slow, printing her "
+    "shocked face in the crema for Theo."
 )
 
 
